@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tio Edson Automático · Demo</title>
+<meta name="theme-color" content="#16181d">
+<link rel="icon" href="icon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="styles.css?v=13">
+</head>
+<body>
+
+<div id="login" class="login">
+  <div class="login-card">
+    <span class="ring big"><img src="img/escudo.png" alt="Escudo Tio Edson"></span>
+    <h1>Olá, Tio Édson!</h1>
+    <p>A escolinha roda sozinha.<br>Você só aprova o que importa.</p>
+    <label class="pillin"><span>E-mail</span><input type="email" value="tioedson@demo.com" readonly></label>
+    <label class="pillin"><span>Senha</span><input type="password" value="demo1234" readonly></label>
+    <button class="btn big" id="btnLogin">Entrar na demo</button>
+    <small>Dados fictícios. Nenhuma mensagem real é enviada.</small>
+  </div>
+</div>
+
+<div id="app" class="app hidden">
+  <main id="view" class="view"></main>
+  <nav class="bnav" id="nav" aria-label="Menu principal"></nav>
+
+  <aside class="phone hidden" id="phone" aria-label="Simulador de WhatsApp">
+    <div class="phone-top">
+      <button id="phoneClose" aria-label="Fechar simulador">Fechar</button>
+      <span>Falar como</span>
+      <select id="waQuem" aria-label="Quem está falando"></select>
+    </div>
+    <div class="phone-screen">
+      <div class="wa-head"><b>Escolinha Tio Edson</b><small>atendimento automático</small></div>
+      <div class="wa-body" id="waBody"></div>
+      <div class="wa-sug" id="waSug"></div>
+      <div class="wa-input"><input placeholder="Escreva como o pai escreveria…" id="waReply" aria-label="Mensagem"><button id="waSend" aria-label="Enviar">➤</button></div>
+    </div>
+  </aside>
+</div>
+
+<div id="modal" class="modal hidden"><div class="modal-card" id="modalCard"></div></div>
+<div id="toast" class="toast" role="status"></div>
+
+<script src="data.js?v=13"></script>
+<script src="app.js?v=13"></script>
+</body>
+</html>
